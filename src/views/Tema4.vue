@@ -320,15 +320,18 @@
 
                 .tarjeta.bg-color-2.p-4.h-100
                   h4.mb-3 d-
-                  p.mb-0 El supervisor aplica la respuesta de primer nivel, como la reasignación de un operario polivalente, o escala la situación al responsable de la programación si el déficit supera la capacidad de respuesta del módulo.
+                  p.mb-0 El supervisor aplica la respuesta de menor costo disponible y, si el déficit no se cubre, escala la situación al responsable de la programación de la producción.
 
                 .tarjeta.bg-color-2.p-4.h-100
                   h4.mb-3 e-
-                  p.mb-0 El trabajador o el supervisor entrega el soporte al área de gestión humana dentro del plazo definido.
+                  p.mb-0 El responsable de la programación decide los ajustes que exceden el alcance del módulo, como horas extras, traslados entre áreas o cambios en la secuencia de pedidos, y los registra en el formato de ajuste del plan. 
 
                 .tarjeta.bg-color-2.p-4.h-100
                   h4.mb-3 f-
-                  p.mb-0 El área de gestión humana o de nómina valida el soporte y aplica el efecto correspondiente en la liquidación del periodo.
+                  p.mb-0 El área de gestión humana recibe los soportes, valida la novedad y la incorpora en la liquidación de la nómina del periodo. 
+                .tarjeta.bg-color-2.p-4.h-100
+                  h4.mb-3 g-
+                  p.mb-0 Al cierre del periodo, el responsable de la programación consolida los indicadores de ausentismo, horas extras y cumplimiento, y actualiza las tasas utilizadas en la planeación siguiente.
 
       .titulo-sexto.color-acento-contenido(data-aos='fade-right')
         p.mb-0 #[b Tabla 14.] Responsabilidades en el protocolo de reporte de novedades

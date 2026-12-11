@@ -249,7 +249,7 @@
             .titulo-tercer-nivel.mb-4
               img.titulo-tercer-nivel__icon(src='@/assets/curso/temas/bg/1.svg')
               h3.titulo-tercer-nivel__text.mb-0.px-0.py-2 Límites y registro
-            p.mb-0 El trabajo suplementario, conocido también como horas extras, corresponde a las horas que sobrepasan la jornada pactada por las partes y, cuando no existe pacto o este supera la ley, a las que sobrepasan el tope legal (CST, art. 159). Se diferencia de los recargos por trabajo nocturno o en días de descanso, que remuneran las condiciones en que se presta el trabajo y no su duración. Esta distinción es esencial para el cálculo: una hora nocturna dentro de la jornada ordinaria genera recargo nocturno, mientras que una hora nocturna por fuera de ella es una hora extra nocturna.
+            p.mb-0 Las horas extras, diurnas o nocturnas, no pueden exceder de 2 horas diarias ni de 12 semanales (Ley 2466 de 2025, art. 13). Desde la expedición de esa ley no se requiere autorización previa del Ministerio del Trabajo para laborarlas, pero el empleador debe llevar un registro del trabajo suplementario de cada trabajador con su nombre, la actividad desarrollada, el número de horas y la indicación de si son diurnas o nocturnas, y entregar al trabajador, cuando lo solicite, la relación de horas extras con el soporte del pago (Ley 2466 de 2025, art. 12). El incumplimiento del registro o del pago puede acarrear la suspensión, por seis meses, de la facultad de autorizar trabajo suplementario (Ministerio del Trabajo, 2025). 
         .col-sm-12.col-lg-6
           .bg-color-2.p-4.p-md-5.h-100
             .titulo-tercer-nivel.mb-4
