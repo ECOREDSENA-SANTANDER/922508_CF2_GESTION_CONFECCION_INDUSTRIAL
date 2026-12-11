@@ -193,7 +193,7 @@
         .col-sm-12.col-lg-1.d-none.d-lg-block
           img(src='@/assets/curso/temas/t1/12.svg')
         .col-sm-12.col-lg-11
-          p.mb-0 Los valores fraccionarios presentan que algunas personas deberán atender más de una operación compatible y que otras operaciones necesitarán más de un puesto. El ajuste fino de esas fracciones, la redistribución de cargas y el equilibrio entre estaciones pertenecen al balanceo de la línea. Para la planeación de la mano de obra basta con identificar cuántas personas de cada perfil técnico deben estar disponibles: operarios de máquina plana, de fileteadora, de recubridora, de máquinas especiales y de labores manuales.
+          p.mb-0 Los valores fraccionarios indican que algunas personas deberán atender más de una operación compatible y que otras operaciones necesitarán más de un puesto. El ajuste fino de esas fracciones, la redistribución de cargas y el equilibrio entre estaciones pertenecen al balanceo de la línea. Para la planeación de la mano de obra basta con identificar cuántas personas de cada perfil técnico deben estar disponibles: operarios de máquina plana, de fileteadora, de recubridora, de máquinas especiales y de labores manuales.
 
       .bloque-texto-g.bg-color-2.p-3.p-sm-4.p-md-5.mb-5.br-1(data-aos='fade-right')
         .bloque-texto-g__img.d-none.d-lg-block(
@@ -313,7 +313,7 @@
             img(src='@/assets/curso/temas/t1/20.svg')
             .tarjeta.bg-color-3
               .p-4
-                p.mb-0 La cobertura de operaciones críticas, entendidas como aquellas con mayor tiempo estándar o con exigencias de calidad que afectan la apariencia final de la prenda
+                p.mb-0 La cobertura de operaciones críticas, entendidas como aquellas con mayor tiempo estándar o con exigencias de calidad que afectan la apariencia final de la prenda.
 
         .col-sm-12.col-md-6.col-lg.mb-4.mb-lg-0
           .tarjeta-avatar.hcus-1

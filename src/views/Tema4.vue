@@ -189,7 +189,7 @@
         .col-sm-12.col-lg-7
           p.mb-3 La elección depende de la duración esperada de la novedad. Una ausencia de un día se resuelve, por lo general, con reasignación y, si es necesario, con unas pocas horas extras. Una licencia de dieciocho semanas exige una solución estructural, porque sostenerla con trabajo suplementario superaría los límites legales y elevaría el costo de manera permanente. La flexibilidad de un sistema de producción de prendas descansa en buena medida en la versatilidad de su personal, lo que convierte el desarrollo de la polivalencia en una forma de prevención frente a los efectos del ausentismo.
           .cajon.color-acento-contenido.p-4.mb-0
-            p.mb-0 #[b Criterio de análisis:] toda respuesta a una novedad debe evaluarse en tres dimensiones: su efecto sobre la meta del día, su costo adicional y su conformidad con los límites de jornada. Una solución que recupera la meta, pero excede el límite de horas extras no es una solución admisible.
+            p.mb-0 #[b Criterio de análisis:] toda respuesta a una novedad debe evaluarse en tres dimensiones: su efecto sobre la meta del día, su costo adicional y su conformidad con los límites de jornada. Una solución que recupera la meta pero excede el límite de horas extras no es una solución admisible.
 
       Separador
       #t_4_2.titulo-segundo.color-acento-contenido(data-aos='fade-right')
@@ -250,7 +250,9 @@
               td Novedad que origina el ajuste, déficit estimado, respuesta adoptada, responsable y resultado.
               td Cada vez que se modifica la asignación o el programa.
         .tabla-nota.p-3.bg-color-1
-          p.mb-0 Nota. Ley 2466 de 2025 (art. 12) y el Ministerio del Trabajo (2019). Los campos del registro de trabajo suplementario corresponden al contenido mínimo exigido por la ley; los demás campos son una propuesta técnica.
+          p.mb-0 Nota. Adaptado de Ley 2466 de 2025 (art. 12) y Ministerio del Trabajo (2019). 
+          
+      p Los campos del registro de trabajo suplementario corresponden al contenido mínimo exigido por la ley; los demás campos son una propuesta técnica.
 
       .row.justify-content-center.align-items-start.mb-5(data-aos='fade-right')
         .col-sm-12.col-lg-5.d-none.d-lg-block

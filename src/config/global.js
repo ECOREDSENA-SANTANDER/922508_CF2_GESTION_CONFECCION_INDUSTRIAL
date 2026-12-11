@@ -259,11 +259,11 @@ export default {
     },
     {
       referencia:
-        'Heizer, J., Render, B., & Munson, C. (2020). Operations management: Sustainability and supply chain management [Administración de operaciones: sostenibilidad y gestión de la cadena de suministro] (13.ª ed., edición global). Pearson.',
+        'Heizer, J., Render, B., & Munson, C. (2020). Operations management: sustainability and supply chain management [Administración de operaciones: sostenibilidad y gestión de la cadena de suministro] (13.ª ed., edición global). Pearson.',
     },
     {
       referencia:
-        'Horngren, C. T., Datar, S. M., & Rajan, M. V. (2012). Contabilidad de costos: Un enfoque gerencial (14.ª ed.). Pearson Educación.',
+        'Horngren, C. T., Datar, S. M., & Rajan, M. V. (2012). Contabilidad de costos: un enfoque gerencial (14.ª ed.). Pearson Educación.',
     },
     {
       referencia:
@@ -323,15 +323,15 @@ export default {
     },
     {
       referencia:
-        'Mesa, F. R., & Kaempffer, A. M. (2004). 30 años de estudio sobre ausentismo laboral en Chile: Una perspectiva por tipos de empresas. Revista Médica de Chile, 132(9), 1100–1108.',
+        'Mesa, F. R., & Kaempffer, A. M. (2004). 30 años de estudio sobre ausentismo laboral en Chile: una perspectiva por tipos de empresas. Revista Médica de Chile, 132(9), 1100–1108.',
     },
     {
       referencia:
-        'Ministerio del Trabajo. (2019, 13 de febrero). Resolución 0312 de 2019: Por la cual se definen los estándares mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST). Diario Oficial No. 50.872.',
+        'Ministerio del Trabajo. (2019, 13 de febrero). Resolución 0312 de 2019: por la cual se definen los estándares mínimos del Sistema de Gestión de la Seguridad y Salud en el Trabajo (SG-SST). Diario Oficial No. 50.872.',
     },
     {
       referencia:
-        'Ministerio del Trabajo. (2025, 22 de septiembre). Circular 0102 de 2025: Circular interna sobre el trámite de autorización de trabajo suplementario, Ley 2466 de 2025.',
+        'Ministerio del Trabajo. (2025, 22 de septiembre). Circular 0102 de 2025: circular interna sobre el trámite de autorización de trabajo suplementario, Ley 2466 de 2025.',
     },
     {
       referencia:
@@ -379,12 +379,12 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Lizeth Karina Manchego Suarez',
+          nombre: 'Lizeth Karina Manchego Suárez',
           cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Maria Alejandra Vera Briceño',
+          nombre: 'María Alejandra Vera Briceño',
           cargo: 'Animadora y productora audiovisual',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -394,12 +394,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: '--',
+          nombre: 'Yineth Ibette Gonzalez Quintero',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: '--',
+          nombre: 'Laura Paola Gelvez Manosalva',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
